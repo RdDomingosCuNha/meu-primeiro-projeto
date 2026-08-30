@@ -11,24 +11,90 @@
 
 <body>
 
-  <header class="hero">
+  <nav class="navbar">
 
-    <img
-      src="avatar.jpg"
-      alt="Avatar RiDFoRwiNck"
-      class="avatar"
-    >
+    <div class="nav-terminal">
+      root@ridforwinck:~$ <span class="cursor">_</span>
+    </div>
 
-    <h1>RiDFoRwiNck</h1>
+    <div class="nav-links">
+      <a href="#inicio">INÍCIO</a>
+      <a href="#sobre">SOBRE</a>
+      <a href="#projetos">PROJETOS</a>
+      <a href="#habilidades">SKILLS</a>
+      <a href="#contato">CONTATO</a>
+    </div>
+
+  </nav>
+
+
+  <header class="hero" id="inicio">
+
+    <div class="avatar-wrapper">
+
+      <div class="glitch-ring"></div>
+
+      <img
+        src="avatar.jpg"
+        alt="Avatar RiDFoRwiNck"
+        class="avatar"
+      >
+
+    </div>
+
+
+    <h1 class="glitch-title" data-text="RiDFoRwiNck">
+  RiDFoRwiNck
+</h1>
+
 
     <p class="subtitle">
-      Linux • Git • GitHub • Desenvolvimento • Tecnologia
+      Linux <span>•</span>
+      Git <span>•</span>
+      GitHub <span>•</span>
+      Desenvolvimento <span>•</span>
+      Tecnologia
     </p>
 
+
     <div class="terminal-box">
-  <span class="prompt">root@ridforwinck:~$</span>
-  <span class="typing"> inicializando_portfolio...</span>
+
+      <div class="terminal-header">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <div class="terminal-content">
+
+  <div id="terminal-output">
+
+    <p>
+      <span class="prompt">root@ridforwinck:~$</span>
+      ./portfolio
+    </p>
+
+    <p>&gt; sistema iniciado.</p>
+    <p>&gt; digite <span class="command-highlight">help</span> para ver os comandos.</p>
+
+  </div>
+
+  <div class="terminal-input-line">
+
+    <span class="prompt">root@ridforwinck:~$</span>
+
+    <input
+      type="text"
+      id="terminal-input"
+      autocomplete="off"
+      spellcheck="false"
+      aria-label="Terminal"
+    >
+
+  </div>
+
 </div>
+
 
     <div class="buttons">
 
@@ -44,17 +110,23 @@
         href="#projetos"
         class="button secondary"
       >
-        Ver Projetos
+        Ver Projetos →
       </a>
 
     </div>
+
+
+    <a href="#sobre" class="scroll-down">
+      ↓
+    </a>
 
   </header>
 
 
   <main>
 
-    <section>
+
+    <section id="sobre">
 
       <h2>Sobre mim</h2>
 
@@ -76,9 +148,9 @@
     </section>
 
 
-    <section>
+    <section id="habilidades">
 
-      <h2>Conhecimentos</h2>
+      <h2>Skills</h2>
 
       <div class="skills">
 
@@ -102,6 +174,8 @@
 
         <article class="card project">
 
+          <span class="project-number">01</span>
+
           <h3>Portfólio RiDFoRwiNck</h3>
 
           <p>
@@ -118,7 +192,10 @@
 
         </article>
 
+
         <article class="card project">
+
+          <span class="project-number">02</span>
 
           <h3>Próximo Projeto</h3>
 
@@ -133,14 +210,14 @@
     </section>
 
 
-    <section>
+    <section id="contato">
 
       <h2>Contato</h2>
 
-      <div class="card">
+      <div class="card contact-card">
 
         <p>
-          Quer acompanhar minha evolução?
+          Quer acompanhar minha evolução e meus próximos projetos?
         </p>
 
         <a
@@ -154,6 +231,7 @@
 
     </section>
 
+
   </main>
 
 
@@ -163,11 +241,31 @@
       © 2026 RiDFoRwiNck
     </p>
 
-    <p class="terminal">
+    <p class="terminal-footer">
       root@ridforwinck:~$ building_the_future_
     </p>
+    <p class="secret-hint">
+  <!-- talvez o terminal saiba mais do que mostra -->
+  0x52 0x49 0x44
+</p>
 
   </footer>
+
+<script src="script.js"></script>
+
+<div id="access-overlay" class="access-overlay">
+  <div class="access-box">
+    <p class="access-small">SYSTEM AUTHORIZATION</p>
+
+    <h2>ACCESS GRANTED</h2>
+
+    <p class="access-name">RiDFoRwiNck</p>
+
+    <p class="access-level">
+      LEVEL: UNLOCKED
+    </p>
+  </div>
+</div>
 
 </body>
 </html>
