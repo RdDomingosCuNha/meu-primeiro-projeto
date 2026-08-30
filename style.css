@@ -1599,3 +1599,252 @@ footer {
   }
 
 }
+/* =========================================================
+   CURSOR CYBER
+   ========================================================= */
+
+
+
+.cyber-cursor,
+.cyber-cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  pointer-events: none;
+
+  transform:
+    translate(-50%, -50%);
+
+  z-index: 99999;
+}
+
+.cyber-cursor {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: #ef4444;
+
+  box-shadow:
+    0 0 8px #ef4444,
+    0 0 16px rgba(239, 68, 68, 0.6);
+}
+
+.cyber-cursor-ring {
+  width: 26px;
+  height: 26px;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(239, 68, 68, 0.8);
+
+  box-shadow:
+    0 0 10px rgba(239, 68, 68, 0.25);
+
+  transition:
+    width 0.15s ease,
+    height 0.15s ease,
+    border-color 0.15s ease,
+    background 0.15s ease;
+}
+
+.cyber-cursor-ring.active {
+  width: 40px;
+  height: 40px;
+
+  border-color: #ef4444;
+
+  background:
+    rgba(239, 68, 68, 0.06);
+}
+
+/* esconder no celular */
+
+@media (max-width: 760px) {
+
+  body,
+  a,
+  button,
+  input,
+  textarea {
+    cursor: auto;
+  }
+
+  .cyber-cursor,
+  .cyber-cursor-ring {
+    display: none;
+  }
+}
+@media (pointer: fine) {
+
+  html,
+  body,
+  a,
+  button,
+  input,
+  textarea {
+    cursor: none;
+  }
+
+}
+/* =========================================================
+   EFEITO DE CLIQUE DO CURSOR
+   ========================================================= */
+
+.cyber-cursor-ring.click {
+  animation: cyberClick 0.35s ease-out;
+}
+
+@keyframes cyberClick {
+
+  0% {
+    transform:
+      translate(-50%, -50%)
+      scale(1);
+  }
+
+  50% {
+    transform:
+      translate(-50%, -50%)
+      scale(1.8);
+
+    border-color: #ef4444;
+
+    box-shadow:
+      0 0 12px #ef4444,
+      0 0 30px rgba(239, 68, 68, 0.5);
+  }
+
+  100% {
+    transform:
+      translate(-50%, -50%)
+      scale(1);
+  }
+
+}
+/* =========================================================
+   CYBER NETWORK BACKGROUND
+   ========================================================= */
+
+#cyber-network {
+  position: fixed;
+
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  pointer-events: none;
+
+  z-index: 0;
+
+  opacity: 0.8;
+}
+
+
+/* mantém o conteúdo acima da rede */
+
+.navbar,
+.hero,
+main,
+footer,
+.access-overlay {
+  position: relative;
+  z-index: 1;
+}
+
+
+/* navbar continua acima de tudo */
+
+.navbar {
+  z-index: 1000;
+}
+
+
+/* cursor continua no topo */
+
+.cyber-cursor,
+.cyber-cursor-ring {
+  z-index: 99999;
+}
+
+
+/* brilho suave atrás do avatar */
+
+.hero::after {
+  content: "";
+
+  position: absolute;
+
+  width: 520px;
+  height: 520px;
+
+  top: 80px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(220, 38, 38, 0.09) 0%,
+      rgba(127, 29, 29, 0.035) 35%,
+      transparent 70%
+    );
+
+  filter: blur(20px);
+
+  pointer-events: none;
+
+  z-index: -1;
+
+  animation:
+    cyberAvatarGlow 5s ease-in-out infinite alternate;
+}
+
+
+@keyframes cyberAvatarGlow {
+
+  from {
+    opacity: 0.55;
+    transform:
+      translateX(-50%)
+      scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform:
+      translateX(-50%)
+      scale(1.08);
+  }
+
+}
+
+
+/* matrix */
+
+.matrix-mode .hero::after {
+  background:
+    radial-gradient(
+      circle,
+      rgba(34, 197, 94, 0.10) 0%,
+      rgba(22, 101, 52, 0.04) 35%,
+      transparent 70%
+    );
+}
+
+
+/* acessibilidade */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .hero::after {
+    animation: none;
+  }
+
+}
