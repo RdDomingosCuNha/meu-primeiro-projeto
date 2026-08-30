@@ -6,129 +6,162 @@
 
   <title>RiDFoRwiNck | Portfólio</title>
 
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #0f172a;
-      color: #e2e8f0;
-    }
-
-    header {
-      text-align: center;
-      padding: 70px 20px;
-      background: #111827;
-    }
-
-    h1 {
-      font-size: 42px;
-      margin-bottom: 10px;
-    }
-
-    h2 {
-      color: #60a5fa;
-    }
-
-    section {
-      max-width: 900px;
-      margin: auto;
-      padding: 40px 20px;
-    }
-
-    .card {
-      background: #1e293b;
-      padding: 20px;
-      margin: 15px 0;
-      border-radius: 12px;
-    }
-
-    a {
-      color: #60a5fa;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    footer {
-      text-align: center;
-      padding: 30px;
-      background: #111827;
-      margin-top: 30px;
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <header>
+  <header class="hero">
+
+    <img
+      src="avatar.jpg"
+      alt="Avatar RiDFoRwiNck"
+      class="avatar"
+    >
+
     <h1>RiDFoRwiNck</h1>
-    <p>Desenvolvimento • Linux • Tecnologia</p>
-  </header>
 
-  <section>
-    <h2>Sobre mim</h2>
+    <p class="subtitle">
+      Linux • Git • GitHub • Desenvolvimento • Tecnologia
+    </p>
 
-    <div class="card">
-      <p>
-        Sou RiDFoRwiNck, estudante e entusiasta de tecnologia.
-        Estou desenvolvendo meus conhecimentos em programação,
-        Linux, Git, GitHub e desenvolvimento web.
-      </p>
-    </div>
-  </section>
-
-  <section>
-    <h2>Conhecimentos</h2>
-
-    <div class="card">
-      <p>
-        Linux • Git • GitHub • HTML • VS Code
-      </p>
-    </div>
-  </section>
-
-  <section>
-    <h2>Projetos</h2>
-
-    <div class="card">
-      <h3>Meu primeiro projeto</h3>
-
-      <p>
-        Projeto desenvolvido e versionado utilizando
-        Linux, Git e GitHub.
-      </p>
-
-      <a
-        href="https://github.com/RdDomingosCuNha/meu-primeiro-projeto"
-        target="_blank"
-      >
-        Ver projeto no GitHub
-      </a>
-    </div>
-
-  </section>
-
-  <section>
-    <h2>Contato</h2>
-
-    <div class="card">
-      <p>
-        Acompanhe meus projetos através do GitHub.
-      </p>
+    <div class="buttons">
 
       <a
         href="https://github.com/RdDomingosCuNha"
         target="_blank"
+        class="button"
       >
         GitHub
       </a>
+
+      <a
+        href="#projetos"
+        class="button secondary"
+      >
+        Ver Projetos
+      </a>
+
     </div>
-  </section>
+
+  </header>
+
+
+  <main>
+
+    <section>
+
+      <h2>Sobre mim</h2>
+
+      <div class="card">
+
+        <p>
+          Sou RiDFoRwiNck, estudante e entusiasta de tecnologia.
+          Estou desenvolvendo meus conhecimentos em Linux,
+          programação, Git, GitHub e desenvolvimento web.
+        </p>
+
+        <p>
+          Este portfólio acompanha minha evolução,
+          meus estudos e os projetos que estou desenvolvendo.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <section>
+
+      <h2>Conhecimentos</h2>
+
+      <div class="skills">
+
+        <span>Linux</span>
+        <span>Git</span>
+        <span>GitHub</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>VS Code</span>
+
+      </div>
+
+    </section>
+
+
+    <section id="projetos">
+
+      <h2>Projetos</h2>
+
+      <div class="projects">
+
+        <article class="card project">
+
+          <h3>Portfólio RiDFoRwiNck</h3>
+
+          <p>
+            Meu primeiro projeto publicado na internet
+            usando HTML, CSS, Git, GitHub e GitHub Pages.
+          </p>
+
+          <a
+            href="https://github.com/RdDomingosCuNha/meu-primeiro-projeto"
+            target="_blank"
+          >
+            Ver código →
+          </a>
+
+        </article>
+
+        <article class="card project">
+
+          <h3>Próximo Projeto</h3>
+
+          <p>
+            Em desenvolvimento...
+          </p>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <section>
+
+      <h2>Contato</h2>
+
+      <div class="card">
+
+        <p>
+          Quer acompanhar minha evolução?
+        </p>
+
+        <a
+          href="https://github.com/RdDomingosCuNha"
+          target="_blank"
+        >
+          github.com/RdDomingosCuNha
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
 
   <footer>
-    <p>© 2026 RiDFoRwiNck</p>
+
+    <p>
+      © 2026 RiDFoRwiNck
+    </p>
+
+    <p class="terminal">
+      root@ridforwinck:~$ building_the_future_
+    </p>
+
   </footer>
 
 </body>
