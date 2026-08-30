@@ -285,3 +285,44 @@ footer {
   }
 
 }
+.terminal-box {
+  margin-top: 20px;
+  padding: 12px 18px;
+  border: 1px solid #3f3f46;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.45);
+  font-family: monospace;
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+.prompt {
+  color: #ef4444;
+}
+
+.typing {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid #ef4444;
+
+  animation:
+    typing 3s steps(28) infinite alternate,
+    blink 0.7s infinite;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 220px;
+  }
+}
+
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
+}
